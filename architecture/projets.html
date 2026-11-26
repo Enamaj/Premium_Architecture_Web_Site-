@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets — ATELIER NOIR</title>
+  <meta name="description" content="Projets d'architecture de l'atelier NOIR : résidentiel, tertiaire et réhabilitation.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress"><span></span></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"></span><span data-cle="agence.nom"></span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-page="index.html">Accueil</a>
+      <a href="projets.html" data-page="projets.html">Projets</a>
+      <a href="cabinet.html" data-page="cabinet.html">Le cabinet</a>
+      <a href="services.html" data-page="services.html">Expertises</a>
+      <a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="surtitre reveal">PORTFOLIO · 2021 — 2024</div>
+      <h1 class="reveal-ligne retard-1">Projets</h1>
+      <p class="reveal retard-2">Des lieux pensés pour durer. Chaque projet est une réponse précise à un site, un usage et une histoire.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filtres reveal">
+        <button class="filtre actif" type="button" data-filtre="tous">Tous les projets</button>
+        <button class="filtre" type="button" data-filtre="Résidentiel">Résidentiel</button>
+        <button class="filtre" type="button" data-filtre="Tertiaire">Tertiaire</button>
+        <button class="filtre" type="button" data-filtre="Réhabilitation">Réhabilitation</button>
+      </div>
+      <div class="projets-grid" data-liste="projets"></div>
+    </div>
+  </section>
+
+  <section class="cta-bloc">
+    <div class="container">
+      <div class="surtitre reveal" style="justify-content:center">Et si c'était votre projet ?</div>
+      <h2 class="reveal retard-1" style="margin:24px 0 0">Donnons-lui une forme.</h2>
+      <p class="reveal retard-2">Nous vous répondons sous 48 heures, sans engagement.</p>
+      <a href="contact.html" class="btn btn-plein reveal retard-3">Nous contacter <i>→</i></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo" data-cle="agence.nom"></div>
+        <p class="footer-desc" data-cle="agence.presentation"></p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="projets.html">Projets</a>
+        <a href="cabinet.html">Le cabinet</a>
+        <a href="services.html">Expertises</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p data-cle="agence.adresse"></p>
+        <p data-cle="agence.codePostal"></p>
+        <a href="#" data-href-cle="agence.telephone" data-prefix="tel:" data-cle="agence.telephone"></a>
+        <a href="#" data-href-cle="agence.email" data-prefix="mailto:" data-cle="agence.email"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-cle="footer.mention"></span>
+      <span data-cle="footer.texte"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-contenu">
+    <button class="modal-fermer" data-fermer-modal aria-label="Fermer">×</button>
+    <div class="modal-img"><img src="images/fallback-architecture.svg" alt=""></div>
+    <div class="modal-corps">
+      <div class="modal-infos">
+        <span data-modal-cat></span><span data-modal-lieu></span><span data-modal-annee></span><span data-modal-surface></span>
+      </div>
+      <h2 data-modal-titre></h2>
+      <p data-modal-desc></p>
+      <a href="contact.html" class="btn" style="margin-top:28px">Parler d'un projet similaire <i>→</i></a>
+    </div>
+  </div>
+</div>
+
+<script src="js/contenu.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATELIER NOIR — Architecture & Réalisation</title>
+  <meta name="description" content="ATELIER NOIR, cabinet d'architecture à Paris. Architecture, réhabilitation et suivi de chantier.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress"><span></span></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"></span><span data-cle="agence.nom"></span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-page="index.html">Accueil</a>
+      <a href="projets.html" data-page="projets.html">Projets</a>
+      <a href="cabinet.html" data-page="cabinet.html">Le cabinet</a>
+      <a href="services.html" data-page="services.html">Expertises</a>
+      <a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="surtitre reveal" data-cle="accueil.surtitre"></div>
+      <h1>
+        <span class="reveal-ligne" data-cle="accueil.titreLigne1"></span>
+        <em class="reveal-ligne retard-1" data-cle="accueil.titreLigne2"></em>
+      </h1>
+      <p class="hero-texte reveal retard-2" data-cle="accueil.texteHero"></p>
+      <div class="hero-actions reveal retard-3">
+        <a href="projets.html" class="btn btn-plein">Voir nos projets <i>↗</i></a>
+        <a href="contact.html" class="btn">Parler de mon projet <i>→</i></a>
+      </div>
+    </div>
+    <div class="hero-lateral">ATELIER NOIR — PARIS</div>
+    <div class="scroll-ind">SCROLL</div>
+  </section>
+
+  <!-- BANDEAU DÉFILANT -->
+  <div class="marquee">
+    <div class="marquee-piste">
+      <span>Architecture</span><span>Réhabilitation</span><span>Suivi de chantier</span><span>Urbanisme</span><span>Paris · Lyon · Bordeaux</span>
+      <span>Architecture</span><span>Réhabilitation</span><span>Suivi de chantier</span><span>Urbanisme</span><span>Paris · Lyon · Bordeaux</span>
+    </div>
+  </div>
+
+  <!-- INTRODUCTION -->
+  <section class="section">
+    <div class="container duo">
+      <div class="duo-image reveal">
+        <img src="images/fallback-chantier.svg" data-cle="images.chantier2" alt="Chantier de construction — structure en cours de montage">
+        <span class="duo-legende">CHANTIER EN COURS · 2024</span>
+      </div>
+      <div class="duo-texte">
+        <div class="surtitre reveal">L'AGENCE</div>
+        <h2 class="reveal retard-1" style="margin:22px 0 28px" data-cle="accueil.introTitre"></h2>
+        <p class="reveal retard-1" data-cle="accueil.introTexte1"></p>
+        <p class="reveal retard-2" data-cle="accueil.introTexte2"></p>
+        <a href="cabinet.html" class="btn reveal retard-3">Découvrir le cabinet <i>→</i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS EN AVANT -->
+  <section class="section bg-2">
+    <div class="container">
+      <div class="titre-section">
+        <div class="surtitre reveal">RÉALISATIONS</div>
+        <h2 class="reveal retard-1">Projets sélectionnés</h2>
+        <p class="intro-text reveal retard-2">Une sélection de lieux conçus et suivis par l'agence, du premier croquis à la livraison.</p>
+      </div>
+      <div class="projets-grid" data-liste="projets" data-limite="3"></div>
+      <div class="reveal" style="text-align:center;margin-top:46px">
+        <a href="projets.html" class="btn">Voir tous les projets <i>↗</i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTIQUES -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="stats" data-liste="statistiques"></div>
+    </div>
+  </section>
+
+  <!-- EXPERTISES EN AVANT -->
+  <section class="section bg-2">
+    <div class="container">
+      <div class="titre-section">
+        <div class="surtitre reveal">SAVOIR-FAIRE</div>
+        <h2 class="reveal retard-1">Ce que nous faisons</h2>
+      </div>
+      <div class="expertises" data-liste="services" data-limite="3"></div>
+      <div class="reveal" style="text-align:center;margin-top:46px">
+        <a href="services.html" class="btn">Toutes nos expertises <i>↗</i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CITATION -->
+  <section class="section">
+    <div class="container citation-bloc">
+      <div class="surtitre reveal" style="justify-content:center">Notre vision</div>
+      <blockquote class="reveal retard-1" data-cle="accueil.citation" style="margin-top:30px"></blockquote>
+      <cite class="reveal retard-2" data-cle="accueil.citationAuteur"></cite>
+    </div>
+  </section>
+
+  <!-- APPEL À L'ACTION -->
+  <section class="cta-bloc">
+    <div class="container">
+      <div class="surtitre reveal" style="justify-content:center">Un projet en tête ?</div>
+      <h2 class="reveal retard-1" style="margin:24px 0 0" data-cle="contact.titre"></h2>
+      <p class="reveal retard-2" data-cle="contact.texte"></p>
+      <a href="contact.html" class="btn btn-plein reveal retard-3">Nous écrire <i>→</i></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo" data-cle="agence.nom"></div>
+        <p class="footer-desc" data-cle="agence.presentation"></p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="projets.html">Projets</a>
+        <a href="cabinet.html">Le cabinet</a>
+        <a href="services.html">Expertises</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p data-cle="agence.adresse"></p>
+        <p data-cle="agence.codePostal"></p>
+        <a href="#" data-href-cle="agence.telephone" data-prefix="tel:" data-cle="agence.telephone"></a>
+        <a href="#" data-href-cle="agence.email" data-prefix="mailto:" data-cle="agence.email"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-cle="footer.mention"></span>
+      <span data-cle="footer.texte"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-contenu">
+    <button class="modal-fermer" data-fermer-modal aria-label="Fermer">×</button>
+    <div class="modal-img"><img src="images/fallback-architecture.svg" alt=""></div>
+    <div class="modal-corps">
+      <div class="modal-infos">
+        <span data-modal-cat></span><span data-modal-lieu></span><span data-modal-annee></span><span data-modal-surface></span>
+      </div>
+      <h2 data-modal-titre></h2>
+      <p data-modal-desc></p>
+      <a href="contact.html" class="btn" style="margin-top:28px">Parler d'un projet similaire <i>→</i></a>
+    </div>
+  </div>
+</div>
+
+<script src="js/contenu.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

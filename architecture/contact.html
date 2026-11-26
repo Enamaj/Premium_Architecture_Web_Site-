@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — ATELIER NOIR</title>
+  <meta name="description" content="Contactez ATELIER NOIR, cabinet d'architecture à Paris. Réponse sous 48 heures.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress"><span></span></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"></span><span data-cle="agence.nom"></span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-page="index.html">Accueil</a>
+      <a href="projets.html" data-page="projets.html">Projets</a>
+      <a href="cabinet.html" data-page="cabinet.html">Le cabinet</a>
+      <a href="services.html" data-page="services.html">Expertises</a>
+      <a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="surtitre reveal">NOUS CONTACTER</div>
+      <h1 class="reveal-ligne retard-1" data-cle="contact.titre"></h1>
+      <p class="reveal retard-2" data-cle="contact.texte"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <div class="reveal">
+        <div class="titre-section" style="margin-bottom:34px">
+          <div class="surtitre">Coordonnées</div>
+          <h2 style="font-size:2rem;margin-top:18px">L'agence</h2>
+        </div>
+        <div class="coordonnees">
+          <div class="coordonnee">
+            <span class="lab">Adresse</span>
+            <span class="val" data-cle="agence.adresse"></span>
+            <span class="val" data-cle="agence.codePostal"></span>
+          </div>
+          <div class="coordonnee">
+            <span class="lab">Téléphone</span>
+            <a class="val" href="#" data-href-cle="agence.telephone" data-prefix="tel:" data-cle="agence.telephone"></a>
+          </div>
+          <div class="coordonnee">
+            <span class="lab">Email</span>
+            <a class="val" href="#" data-href-cle="agence.email" data-prefix="mailto:" data-cle="agence.email"></a>
+          </div>
+          <div class="coordonnee">
+            <span class="lab">Horaires</span>
+            <span class="val" data-cle="contact.horaires"></span>
+          </div>
+        </div>
+        <div class="surtitre" style="margin-top:34px">Nous trouver</div>
+        <iframe class="map" data-href-cle="contact.maps" src="about:blank" title="Carte de l'agence" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <div class="reveal retard-1">
+        <div class="titre-section" style="margin-bottom:34px">
+          <div class="surtitre">Votre demande</div>
+          <h2 style="font-size:2rem;margin-top:18px">Écrivez-nous</h2>
+        </div>
+        <form class="formulaire" id="formContact">
+          <div class="form-ligne">
+            <div class="champ">
+              <label for="nom">Nom et prénom *</label>
+              <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
+            </div>
+            <div class="champ">
+              <label for="telephone">Téléphone</label>
+              <input id="telephone" name="telephone" type="tel" placeholder="06 00 00 00 00">
+            </div>
+          </div>
+          <div class="champ">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" placeholder="vous@exemple.fr" required>
+          </div>
+          <div class="champ">
+            <label for="sujet">Type de projet</label>
+            <select id="sujet" name="sujet">
+              <option>Construction neuve</option>
+              <option>Réhabilitation / rénovation</option>
+              <option>Extension</option>
+              <option>Suivi de chantier</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="message">Votre message *</label>
+            <textarea id="message" name="message" placeholder="Parlez-nous de votre projet, du lieu, des surfaces, du calendrier…" required></textarea>
+          </div>
+          <div class="form-statut" role="status"></div>
+          <button type="submit" class="btn btn-plein">Envoyer ma demande <i>→</i></button>
+          <p class="texte-gris" style="font-size:.85rem">* Champs obligatoires. En envoyant ce formulaire, votre messagerie s'ouvrira avec le message pré-rempli à destination de l'agence.</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo" data-cle="agence.nom"></div>
+        <p class="footer-desc" data-cle="agence.presentation"></p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="projets.html">Projets</a>
+        <a href="cabinet.html">Le cabinet</a>
+        <a href="services.html">Expertises</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p data-cle="agence.adresse"></p>
+        <p data-cle="agence.codePostal"></p>
+        <a href="#" data-href-cle="agence.telephone" data-prefix="tel:" data-cle="agence.telephone"></a>
+        <a href="#" data-href-cle="agence.email" data-prefix="mailto:" data-cle="agence.email"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-cle="footer.mention"></span>
+      <span data-cle="footer.texte"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/contenu.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

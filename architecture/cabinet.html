@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le cabinet — ATELIER NOIR</title>
+  <meta name="description" content="Découvrez l'équipe et l'approche d'ATELIER NOIR, cabinet d'architecture à Paris.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress"><span></span></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"></span><span data-cle="agence.nom"></span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-page="index.html">Accueil</a>
+      <a href="projets.html" data-page="projets.html">Projets</a>
+      <a href="cabinet.html" data-page="cabinet.html">Le cabinet</a>
+      <a href="services.html" data-page="services.html">Expertises</a>
+      <a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="surtitre reveal">LE CABINET · DEPUIS <span data-cle="agence.fondation"></span></div>
+      <h1 class="reveal-ligne retard-1">Une architecture<br>de la matière<br>et du temps.</h1>
+      <p class="reveal retard-2" data-cle="agence.presentation"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container duo">
+      <div class="duo-texte">
+        <div class="surtitre reveal">Notre histoire</div>
+        <h2 class="reveal retard-1" style="margin:22px 0 28px" data-cle="accueil.introTitre"></h2>
+        <p class="reveal retard-1" data-cle="accueil.introTexte1"></p>
+        <p class="reveal retard-2" data-cle="accueil.introTexte2"></p>
+        <a href="projets.html" class="btn reveal retard-3">Voir nos réalisations <i>↗</i></a>
+      </div>
+      <div class="duo-image reveal">
+        <img src="images/fallback-architecture.svg" data-cle="images.interieur" alt="Espace intérieur contemporain en béton et métal noir">
+        <span class="duo-legende">ATELIER · ESPACE DE TRAVAIL</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="stats" data-liste="statistiques"></div>
+    </div>
+  </section>
+
+  <section class="section bg-2">
+    <div class="container">
+      <div class="titre-section">
+        <div class="surtitre reveal">L'ÉQUIPE</div>
+        <h2 class="reveal retard-1">Les personnes derrière les projets</h2>
+        <p class="intro-text reveal retard-2">Une équipe soudée, architectes et chefs de projet, qui suit chaque dossier de bout en bout.</p>
+      </div>
+      <div class="equipe" data-liste="equipe"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container citation-bloc">
+      <blockquote class="reveal" data-cle="accueil.citation"></blockquote>
+      <cite class="reveal retard-1" data-cle="accueil.citationAuteur"></cite>
+    </div>
+  </section>
+
+  <section class="cta-bloc">
+    <div class="container">
+      <div class="surtitre reveal" style="justify-content:center">Travaillons ensemble</div>
+      <h2 class="reveal retard-1" style="margin:24px 0 0" data-cle="contact.titre"></h2>
+      <p class="reveal retard-2" data-cle="contact.texte"></p>
+      <a href="contact.html" class="btn btn-plein reveal retard-3">Nous écrire <i>→</i></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo" data-cle="agence.nom"></div>
+        <p class="footer-desc" data-cle="agence.presentation"></p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="projets.html">Projets</a>
+        <a href="cabinet.html">Le cabinet</a>
+        <a href="services.html">Expertises</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p data-cle="agence.adresse"></p>
+        <p data-cle="agence.codePostal"></p>
+        <a href="#" data-href-cle="agence.telephone" data-prefix="tel:" data-cle="agence.telephone"></a>
+        <a href="#" data-href-cle="agence.email" data-prefix="mailto:" data-cle="agence.email"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-cle="footer.mention"></span>
+      <span data-cle="footer.texte"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/contenu.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

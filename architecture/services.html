@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expertises — ATELIER NOIR</title>
+  <meta name="description" content="Architecture, réhabilitation, suivi de chantier et urbanisme : les expertises d'ATELIER NOIR.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress"><span></span></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"></span><span data-cle="agence.nom"></span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-page="index.html">Accueil</a>
+      <a href="projets.html" data-page="projets.html">Projets</a>
+      <a href="cabinet.html" data-page="cabinet.html">Le cabinet</a>
+      <a href="services.html" data-page="services.html">Expertises</a>
+      <a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="surtitre reveal">SAVOIR-FAIRE</div>
+      <h1 class="reveal-ligne retard-1">Expertises</h1>
+      <p class="reveal retard-2">De la première esquisse à la remise des clés, nous couvrons l'ensemble de la chaîne de conception et de réalisation.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="titre-section">
+        <div class="surtitre reveal">Nos métiers</div>
+        <h2 class="reveal retard-1">Quatre expertises complémentaires</h2>
+      </div>
+      <div class="expertises" data-liste="services"></div>
+    </div>
+  </section>
+
+  <section class="section bg-2">
+    <div class="container">
+      <div class="titre-section">
+        <div class="surtitre reveal">En détail</div>
+        <h2 class="reveal retard-1">Ce que comprend chaque mission</h2>
+        <p class="intro-text reveal retard-2">Cliquez sur une rubrique pour déplier le détail de notre accompagnement.</p>
+      </div>
+      <div class="accordion" data-liste="accordionServices"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="titre-section">
+        <div class="surtitre reveal">Notre méthode</div>
+        <h2 class="reveal retard-1">Quatre étapes, une même exigence</h2>
+      </div>
+      <div class="etapes" data-liste="etapes"></div>
+    </div>
+  </section>
+
+  <section class="cta-bloc">
+    <div class="container">
+      <div class="surtitre reveal" style="justify-content:center">Votre projet</div>
+      <h2 class="reveal retard-1" style="margin:24px 0 0" data-cle="contact.titre"></h2>
+      <p class="reveal retard-2" data-cle="contact.texte"></p>
+      <a href="contact.html" class="btn btn-plein reveal retard-3">Nous contacter <i>→</i></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo" data-cle="agence.nom"></div>
+        <p class="footer-desc" data-cle="agence.presentation"></p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="projets.html">Projets</a>
+        <a href="cabinet.html">Le cabinet</a>
+        <a href="services.html">Expertises</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p data-cle="agence.adresse"></p>
+        <p data-cle="agence.codePostal"></p>
+        <a href="#" data-href-cle="agence.telephone" data-prefix="tel:" data-cle="agence.telephone"></a>
+        <a href="#" data-href-cle="agence.email" data-prefix="mailto:" data-cle="agence.email"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-cle="footer.mention"></span>
+      <span data-cle="footer.texte"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/contenu.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
